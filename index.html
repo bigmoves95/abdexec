@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ABD Executive Travel | Party Bus, Executive Minibus, V-Class &amp; Rolls-Royce Hire</title>
+<meta name="description" content="ABD Executive Travel: chauffeur-driven party bus, executive minibus, Mercedes V-Class and Rolls-Royce hire. Call or WhatsApp, we reply in 10 minutes.">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" href="img/favicon.png">
+<meta property="og:title" content="ABD Executive Travel">
+<meta property="og:description" content="Party bus, executive minibus, Mercedes V-Class and Rolls-Royce hire. Replies in 10 mins.">
+<meta property="og:image" content="img/rr-cullinan-front.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0c0b;--bg2:#121110;--card:#191816;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);--text:#f3efe8;--muted:#9d978d;--soft:#cfc8bc;--accent:#bd9736;--accent2:#d3aa49;--wa:#3ecf7a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased;padding-bottom:88px;font-size:16px}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.wrap{width:min(1120px,90%);margin:0 auto}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;letter-spacing:-.01em;line-height:1.05}
+h2{font-size:clamp(2.2rem,5vw,3.4rem);margin:.15rem 0 .4rem}
+.label{font-size:.85rem;font-weight:600;color:var(--accent);letter-spacing:.02em}
+
+/* buttons: flat, quiet */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;font-weight:600;font-size:.95rem;padding:14px 26px;border-radius:14px;transition:background .25s,border-color .25s,color .25s,transform .15s;cursor:pointer;border:1px solid transparent;white-space:nowrap}
+.btn:active{transform:scale(.98)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-gold{background:var(--accent2);color:#1a1712}
+.btn-gold:hover{background:#ddb95c}
+.btn-wa,.btn-ghost{background:rgba(255,255,255,.04);border-color:var(--line2);color:var(--text)}
+.btn-wa svg{color:var(--wa)}
+.btn-wa:hover,.btn-ghost:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.24)}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.reply{font-size:.82rem;color:var(--muted);margin-top:16px}
+.reply::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--wa);margin-right:8px;vertical-align:middle;opacity:.85}
+
+/* vehicle sections */
+.veh{padding:110px 0 100px;scroll-margin-top:70px}
+.veh:nth-of-type(odd){background:var(--bg2)}
+.veh-head{margin-bottom:20px}
+.specs{color:var(--muted);font-size:.95rem}
+.veh-cta{display:flex;justify-content:center;margin-top:30px}
+.cblock+.cblock{margin-top:36px}
+
+/* coverflow, softened */
+.cf{--w:clamp(230px,62vw,330px);--h:calc(var(--w)*4/3);position:relative;height:calc(var(--h) + 50px);perspective:1800px;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none;outline:none}
+.cf-vid{--w:clamp(220px,58vw,310px);--h:calc(var(--w)*16/9)}
+.cf .sl{position:absolute;top:50%;left:50%;width:var(--w);height:var(--h);border-radius:18px;overflow:hidden;background:#000;cursor:pointer;
+  transform:translate(-50%,-50%) translateX(var(--x,0)) scale(var(--s,1)) rotateY(var(--ry,0deg));opacity:var(--o,1);z-index:var(--z,1);filter:brightness(var(--b,1));
+  transition:transform 1s cubic-bezier(.2,.8,.2,1),opacity 1s,filter 1s,box-shadow 1s;will-change:transform}
+.cf .sl.on{box-shadow:0 40px 80px -30px rgba(0,0,0,.95);cursor:zoom-in}
+.cf .sl img,.cf .sl video{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.prog{display:flex;align-items:center;gap:16px;margin-top:6px;max-width:520px}
+.prog .sbtn{width:36px;height:36px;border-radius:50%;border:1px solid var(--line2);background:transparent;color:var(--soft);display:grid;place-items:center;cursor:pointer;flex:none;transition:border-color .25s,color .25s}
+.prog .sbtn:hover{border-color:rgba(255,255,255,.35);color:#fff}
+.prog .sbtn svg{width:14px;height:14px}
+.bar{flex:1;height:2px;background:var(--line);border-radius:2px;overflow:hidden}
+.bar span{display:block;height:100%;width:0;background:var(--accent);opacity:.8}
+.count{font-size:.78rem;font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums;min-width:52px;text-align:center;letter-spacing:.06em}
+.count b{color:var(--text);font-weight:600}
+
+/* occasions */
+.occ{padding:90px 0 40px;text-align:center}
+.occ-line{font-family:"Cormorant Garamond",serif;font-size:clamp(1.5rem,3.6vw,2.2rem);line-height:1.35;color:var(--soft);max-width:36ch;margin:10px auto 0}
+.occ-line span{white-space:nowrap}
+.occ-line i{font-style:normal;color:var(--accent);opacity:.6;padding:0 .25em}
+
+/* final */
+.final{position:relative;overflow:hidden;text-align:center;padding:90px 0 100px}
+.final .wrap{position:relative;z-index:2}
+.final .cta-row{justify-content:center;margin-top:22px}
+footer{padding:40px 0 34px;border-top:1px solid var(--line);color:var(--muted);font-size:.84rem}
+.foot{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+.foot img{height:52px;width:auto;opacity:.9}
+.foot a:hover{color:var(--text)}
+
+/* mobile bar + desktop fab */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(13,12,11,.85);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-top:1px solid var(--line)}
+.mbar .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mbar .btn{padding:13px 10px;font-size:.92rem}
+.mbar .note{text-align:center;font-size:.7rem;color:var(--muted);margin-bottom:7px}
+.fab{position:fixed;right:24px;bottom:24px;z-index:60;display:none}
+.fab a.circle{width:54px;height:54px;border-radius:50%;background:#1d1c1a;border:1px solid var(--line2);display:grid;place-items:center;box-shadow:0 14px 34px -10px rgba(0,0,0,.8);transition:transform .25s,border-color .25s}
+.fab a.circle:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.3)}
+.fab svg{width:26px;height:26px;color:var(--wa)}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(8,8,7,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);display:grid;place-items:center;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.lb.open{opacity:1;visibility:visible}
+.lb-stage{width:min(92vw,560px);height:min(82svh,900px);display:grid;place-items:center}
+.lb-stage img,.lb-stage video{max-width:100%;max-height:100%;border-radius:16px;object-fit:contain;animation:lbIn .4s cubic-bezier(.2,.8,.2,1)}
+@keyframes lbIn{from{opacity:0;transform:scale(.97)}}
+.lb .sbtn{position:absolute;top:50%;translate:0 -50%;width:46px;height:46px;border-radius:50%;border:1px solid var(--line2);background:rgba(0,0,0,.4);color:#fff;display:grid;place-items:center;cursor:pointer}
+.lb .sbtn svg{width:16px;height:16px}
+.lb .lp{left:max(12px,4vw)}.lb .ln{right:max(12px,4vw)}
+.lb-x{position:absolute;top:calc(14px + env(safe-area-inset-top));right:14px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);background:rgba(0,0,0,.4);color:#fff;font-size:1.5rem;line-height:1;cursor:pointer}
+.lb-n{display:none;position:absolute;top:calc(26px + env(safe-area-inset-top));left:50%;translate:-50% 0;font-size:.78rem;letter-spacing:.08em;color:var(--muted)}
+
+.rv{opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (min-width:900px){body{padding-bottom:0}.mbar{display:none}.fab{display:block}}
+@media (max-width:1060px){header .nav-links{display:none}}
+@media (max-width:899px){.veh{padding:80px 0 72px}.lb .sbtn{display:none}}
+@media (max-width:640px){
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* ===== restored original header + opening section ===== */
+.hero .reply::before{display:none}
+header,.hero,.mbar{--wa:#25d366;--line:#26262d;--card:#17171c;--muted:#a3a09a;--text:#f2f0eb;--gold:#bd9736;--gold2:#d3aa49;--goldDeep:#aa7f1e;font-family:Montserrat,system-ui,sans-serif}
+.hero .gold{color:var(--gold2)}
+.hero .serif{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;letter-spacing:0}
+.hero h1{font-family:Montserrat,system-ui,sans-serif;line-height:1.1;letter-spacing:-.01em}
+:is(header,.hero,.mbar) .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font-weight:700;font-size:1rem;padding:15px 26px;border-radius:999px;transition:transform .15s,box-shadow .2s;cursor:pointer;border:0;white-space:nowrap}
+:is(header,.hero,.mbar) .btn:active{transform:scale(.97)}
+:is(header,.hero,.mbar) .btn svg{width:20px;height:20px;flex:none}
+:is(header,.hero,.mbar) .btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold) 55%,var(--goldDeep));color:#16120a;box-shadow:0 10px 30px -10px rgba(189,151,54,.7)}
+:is(header,.hero,.mbar) .btn-gold:hover{box-shadow:0 14px 38px -10px rgba(189,151,54,.95)}
+:is(header,.hero,.mbar) .btn-wa{background:var(--wa);color:#05210f;box-shadow:0 10px 30px -10px rgba(37,211,102,.6)}
+:is(header,.hero,.mbar) .btn-wa:hover{box-shadow:0 14px 38px -10px rgba(37,211,102,.9)}
+:is(header,.hero,.mbar) .btn-ghost{border:1px solid rgba(255,255,255,.22);color:var(--text);background:rgba(255,255,255,.04)}
+:is(header,.hero,.mbar) .btn-ghost:hover{border-color:var(--gold)}
+:is(header,.hero,.mbar) .cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+:is(header,.hero,.mbar) .reply{display:inline-flex;align-items:center;gap:.55rem;font-size:.82rem;font-weight:600;color:#d9f7e4;background:rgba(37,211,102,.12);border:1px solid rgba(37,211,102,.35);padding:7px 14px;border-radius:999px}
+:is(header,.hero,.mbar) .dot{width:9px;height:9px;border-radius:50%;background:var(--wa);box-shadow:0 0 0 0 rgba(37,211,102,.7);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.scrolled{background:rgba(11,11,13,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+header .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+header .brand{display:flex;align-items:center;gap:12px}
+header .brand img{height:36px;width:auto}
+header .brand span{font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;line-height:1.35;font-weight:600}
+header .brand span b{display:block;color:var(--gold2);font-weight:600}
+header .nav-links{display:flex;gap:6px;font-size:.84rem;font-weight:600}
+header .nav-links a{padding:8px 14px;border-radius:999px;color:#cfccc5;transition:color .2s,background .2s}
+header .nav-links a:hover{color:var(--gold2)}
+header .nav-links a.on{color:#16120a;background:var(--gold2)}
+header .nav .btn{padding:10px 18px;font-size:.88rem}
+
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:110px 0 60px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url(img/rr-cullinan-front.jpg) center 55%/cover no-repeat;transform:scale(1.05);animation:drift 20s ease-in-out infinite alternate}
+@keyframes drift{to{transform:scale(1.13) translateY(-10px)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,13,.7) 0%,rgba(11,11,13,.55) 35%,rgba(11,11,13,.88) 75%,var(--bg) 100%)}
+.hero .wrap{position:relative;z-index:2;text-align:center}
+.hero .hero-logo{width:min(200px,50vw);margin:0 auto 22px;filter:drop-shadow(0 6px 24px rgba(0,0,0,.6))}
+.hero h1{font-size:clamp(2.4rem,7vw,4.4rem);font-weight:800;margin-bottom:12px}
+.hero h1 .serif{color:var(--gold2);font-size:1.1em}
+.hero p.lead{font-size:clamp(1rem,2.2vw,1.15rem);color:#dedad2;margin-bottom:34px}
+
+/* fleet tier picker */
+.hero .tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:920px;margin:0 auto 30px}
+.hero .tier{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;padding:22px 12px 18px;border-radius:20px;background:rgba(20,20,25,.62);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.12);transition:transform .25s,border-color .25s,background .25s;text-align:center}
+.hero .tier:hover{transform:translateY(-4px);border-color:rgba(189,151,54,.7);background:rgba(30,26,18,.75)}
+.hero .tier .ti{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(145deg,rgba(211,170,73,.18),rgba(189,151,54,.05));border:1px solid rgba(189,151,54,.35)}
+.hero .tier .ti svg{width:28px;height:28px;color:var(--gold2)}
+.hero .tier b{font-size:.98rem;font-weight:700;line-height:1.2}
+.hero .tier small{font-size:.74rem;color:var(--muted);font-weight:500}
+.hero .tier .arr{position:absolute;top:12px;right:12px;width:14px;height:14px;color:rgba(255,255,255,.35);transition:color .25s,transform .25s}
+.hero .tier:hover .arr{color:var(--gold2);transform:translateY(2px)}
+.hero .cta-row{justify-content:center}
+.hero .reply{margin-top:18px}
+
+@media (max-width:640px){
+.hero .tiers{grid-template-columns:1fr 1fr;gap:10px}
+.hero .tier{padding:18px 10px 14px}
+.hero .tier .ti{width:46px;height:46px;border-radius:14px}
+.hero .tier .ti svg{width:24px;height:24px}
+.hero .tier b{font-size:.9rem}
+.hero .cta-row .btn{flex:1 1 40%;padding:14px 12px}
+header .nav .btn span{display:none}
+header .nav .btn{padding:10px 13px}
+header .brand span{display:none}
+}
+
+.hero .btn-wa svg,.mbar .btn-wa svg{color:inherit}
+@media (max-width:1060px){header .nav-links{display:none}}
+
+/* header without logo: links left, phone right */
+header .nav{justify-content:space-between}
+header .hdr-call{margin-left:auto;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+@media (max-width:640px){header .nav .hdr-call span{display:inline}header .nav .hdr-call{padding:10px 16px;font-size:.88rem}}
+.hero h1{margin-bottom:30px}
+
+/* back to top */
+.totop{position:fixed;right:24px;bottom:92px;z-index:59;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:rgba(25,24,22,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#e8e2d6;display:grid;place-items:center;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .35s,transform .35s,visibility .35s,border-color .25s;box-shadow:0 12px 28px -10px rgba(0,0,0,.8)}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop:hover{border-color:rgba(189,151,54,.6)}
+.totop svg{width:18px;height:18px}
+@media (max-width:899px){.totop{right:14px;bottom:calc(84px + env(safe-area-inset-bottom))}}
+
+/* vehicle name as the main section heading */
+.veh-head .label{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(1.7rem,4.2vw,2.8rem);font-weight:600;line-height:1;letter-spacing:-.01em;color:var(--accent2);margin-bottom:6px}
+
+
+
+/* party bus spec + events panel */
+.pb-info{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);margin:36px 0 8px;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.025)}
+.pb-col{padding:30px 36px}
+.pb-col+.pb-col{border-left:1px solid var(--line)}
+.pb-col h3{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:20px}
+.pb-list{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 28px}
+.pb-list li{display:flex;align-items:center;gap:12px;font-size:.98rem;line-height:1.4;color:var(--text);white-space:nowrap}
+.pb-list svg{width:18px;height:18px;flex:none;color:var(--accent);padding:3px;border-radius:50%;background:rgba(189,151,54,.12);box-sizing:content-box}
+@media (max-width:760px){
+  .pb-info{grid-template-columns:1fr}
+  .pb-col{padding:24px 22px}
+  .pb-col+.pb-col{border-left:0;border-top:1px solid var(--line)}
+  .pb-list{grid-template-columns:1fr;gap:14px}
+  .pb-list li{font-size:.95rem;white-space:normal}
+}
+
+/* google review card (Big Moves style) */
+.reviews{padding:56px 0 0;background:var(--bg2)}
+.gr-card{max-width:620px;margin:0 auto;background:#fff;color:#1b1b1f;border-radius:22px;padding:22px 26px;box-shadow:0 24px 50px -24px rgba(0,0,0,.8)}
+.gr-top{display:flex;align-items:center;gap:12px}
+.gr-g{width:30px;height:30px;flex:none}
+.gr-score{font-family:Montserrat,system-ui,sans-serif;font-size:1.6rem;font-weight:800;line-height:1}
+.gr-stars{display:flex;gap:3px;color:#bd9736}
+.gr-stars svg{width:20px;height:20px}
+.gr-all{margin-left:auto;font-weight:600;color:#5f6368;font-size:.85rem;white-space:nowrap;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(95,99,104,.35);transition:color .2s}
+.gr-all:hover{color:#1b1b1f}
+.gr-quote{margin-top:14px;font-size:1.12rem;line-height:1.5;font-weight:500;min-height:4.5em;transition:opacity .5s ease}
+.gr-quote.fade{opacity:0}
+.gr-name{color:#5f6368;font-weight:600}
+@media (max-width:640px){.gr-card{padding:20px}.gr-score{font-size:1.4rem}.gr-stars svg{width:17px;height:17px}.gr-quote{font-size:1.02rem}}
+#party-bus{padding-top:70px}
+
+/* blue call buttons */
+.btn.btn-gold,:is(header,.hero,.mbar) .btn.btn-gold{background:linear-gradient(135deg,#4f80f2,#2f5bd3 55%,#2447b0);color:#fff;box-shadow:0 10px 28px -10px rgba(47,91,211,.75);border:0}
+.btn.btn-gold:hover,:is(header,.hero,.mbar) .btn.btn-gold:hover{box-shadow:0 14px 34px -10px rgba(47,91,211,.95);background:linear-gradient(135deg,#5b8af5,#3463dc 55%,#284fbd)}
+/* subtle nudge on call + whatsapp */
+@keyframes nudge{0%,82%,100%{transform:none}86%{transform:translateY(-3px) scale(1.035)}90%{transform:translateY(0) scale(.99)}94%{transform:translateY(-1px) scale(1.015)}}
+.hero .cta-row .btn,.mbar .btn,.final .cta-row .btn{animation:nudge 6.5s ease-in-out infinite}
+.hero .cta-row .btn-wa,.mbar .btn-wa,.final .cta-row .btn-wa{animation-delay:.9s}
+
+/* header: number at top, review ticker once scrolled */
+header .nav{position:relative}
+header .hdr-call{transition:opacity .35s,visibility .35s,transform .35s}
+.hdr-rev{position:absolute;right:0;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:10px;max-width:520px;padding:8px 16px 8px 10px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);transition:opacity .4s,visibility .4s,transform .4s;color:#f2f0eb;font-family:Montserrat,system-ui,sans-serif}
+.hdr-g{width:22px;height:22px;flex:none;background:#fff;border-radius:50%;padding:3px;box-sizing:content-box}
+.hdr-stars{display:flex;gap:1px;color:#bd9736;flex:none}
+.hdr-stars svg{width:14px;height:14px}
+.hdr-q{font-size:.82rem;font-weight:600;line-height:1.3;transition:opacity .4s;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.hdr-q b{font-weight:600;color:#b9b4aa;margin-left:4px}
+.hdr-q.fade{opacity:0}
+header.scrolled .hdr-call{opacity:0;visibility:hidden;transform:translateY(-6px)}
+header.scrolled .hdr-rev{opacity:1;visibility:visible;transform:translateY(-50%)}
+@media (max-width:640px){
+  .hdr-rev{left:0;right:0;max-width:none;padding:7px 14px 7px 8px;gap:8px}
+  .hdr-stars svg{width:12px;height:12px}
+  .hdr-q{font-size:.76rem}
+}
+
+/* per-vehicle enquiry button beside heading */
+.veh-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 32px;flex-wrap:wrap}
+.veh-enq{padding:12px 20px;font-size:.9rem;flex:none}
+@media (max-width:640px){.veh-enq{width:100%}}
+/* desktop: number always visible next to reviews */
+.hdr-num{display:none}
+@media (min-width:900px){
+  header .nav .hdr-rev{position:static;transform:none;margin-left:auto;max-width:430px;min-width:0;opacity:1;visibility:visible}
+  header .nav .hdr-q{-webkit-line-clamp:1;white-space:nowrap;text-overflow:ellipsis;display:block}
+  .hdr-num{display:inline-flex;align-items:center;gap:8px;flex:none;padding:10px 18px;border-radius:999px;background:linear-gradient(135deg,#4f80f2,#2f5bd3 55%,#2447b0);color:#fff;font-family:Montserrat,system-ui,sans-serif;font-weight:700;font-size:.92rem;letter-spacing:.02em;box-shadow:0 10px 26px -10px rgba(47,91,211,.75)}
+  .hdr-num svg{width:16px;height:16px}
+  header .nav{gap:16px}
+}
+/* call back (desktop) */
+.desk-only{display:none}
+.fab{align-items:center;gap:12px}
+.cb-pill{display:none;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(25,24,22,.9);backdrop-filter:blur(10px);color:#f2f0eb;font-weight:600;font-size:.88rem;cursor:pointer;box-shadow:0 12px 28px -10px rgba(0,0,0,.8);transition:border-color .25s}
+.cb-pill:hover{border-color:rgba(79,128,242,.7)}
+.cb-pill svg{width:16px;height:16px;color:#6f98f6}
+@media (min-width:900px){.desk-only{display:inline-flex}.cb-pill{display:inline-flex}.fab{display:flex}}
+.cb-modal{margin:auto;border:0;padding:0;border-radius:22px;background:#17161a;color:#f2f0eb;width:min(440px,92vw);box-shadow:0 40px 90px -30px rgba(0,0,0,.95)}
+.cb-modal::backdrop{background:rgba(5,5,7,.7);backdrop-filter:blur(6px)}
+.cb-form{position:relative;display:grid;gap:14px;padding:30px 28px 24px}
+.cb-form h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:2rem;font-weight:600;line-height:1}
+.cb-sub{color:var(--muted);font-size:.9rem;margin-top:-4px}
+.cb-form label{display:grid;gap:6px;font-size:.78rem;font-weight:600;color:#cfc8bc}
+.cb-form input,.cb-form select{font:inherit;font-size:.95rem;color:#f2f0eb;background:#0f0f12;border:1px solid #2e2d33;border-radius:12px;padding:12px 13px;outline:none;width:100%}
+.cb-form input:focus,.cb-form select:focus{border-color:#4f80f2}
+.cb-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cb-send{margin-top:4px;width:100%}
+.cb-note{font-size:.78rem;color:var(--muted);text-align:center}
+.cb-note a{color:#9db8f8;font-weight:600}
+.cb-x{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.14);background:transparent;color:#f2f0eb;font-size:1.4rem;line-height:1;cursor:pointer}
+
+/* slick call + whatsapp buttons (Big Moves style) */
+.btn.btn-gold,.btn.btn-wa,:is(header,.hero,.mbar,.final) .btn.btn-gold,:is(header,.hero,.mbar,.final) .btn.btn-wa{border:0;border-radius:999px;color:#fff;font-weight:700;letter-spacing:.01em;padding:15px 28px;transition:transform .2s ease,filter .2s ease,box-shadow .2s ease}
+.btn.btn-gold,:is(header,.hero,.mbar,.final) .btn.btn-gold{background:linear-gradient(135deg,#5585f3 0%,#3a63d8 55%,#2d4fbc 100%);box-shadow:0 12px 26px -12px rgba(45,79,188,.85),inset 0 1px 0 rgba(255,255,255,.22)}
+.btn.btn-wa,:is(header,.hero,.mbar,.final) .btn.btn-wa{background:linear-gradient(135deg,#66c676 0%,#48a85a 55%,#3a904b 100%);box-shadow:0 12px 26px -12px rgba(58,144,75,.85),inset 0 1px 0 rgba(255,255,255,.22)}
+.btn.btn-gold:hover,.btn.btn-wa:hover,:is(header,.hero,.mbar,.final) .btn.btn-gold:hover,:is(header,.hero,.mbar,.final) .btn.btn-wa:hover{filter:brightness(1.07);transform:translateY(-1px)}
+.btn.btn-gold svg,.btn.btn-wa svg,:is(header,.hero,.mbar,.final) .btn svg{color:#fff;width:20px;height:20px}
+.hero .cta-row .btn{min-width:200px}
+.mbar .btn.btn-gold,.mbar .btn.btn-wa{padding:15px 10px;font-size:1rem}
+.veh-enq.btn-wa{padding:12px 22px}
+.cb-send.btn-gold{border-radius:14px}
+.hdr-num{background:linear-gradient(135deg,#5585f3 0%,#3a63d8 55%,#2d4fbc 100%)!important;box-shadow:0 10px 24px -12px rgba(45,79,188,.85),inset 0 1px 0 rgba(255,255,255,.22)!important}
+@media (max-width:640px){.hero .cta-row .btn{min-width:0}}
+
+/* ===== match the logo: Montserrat throughout, logo gold, one centre line ===== */
+body,header,.hero,.mbar,button,input,select{font-family:Montserrat,system-ui,sans-serif}
+h1,h2,h3,.serif,.occ-line,.cb-form h3,.veh-head .label,.hero .serif,.hero h1,.rv-score{font-family:Montserrat,system-ui,sans-serif!important;font-style:normal!important}
+.hero h1{font-weight:700;letter-spacing:-.01em}
+.hero h1 .serif{font-weight:600;font-size:1em;letter-spacing:-.01em;color:#d3aa49}
+.veh-head{flex-direction:column;align-items:center;text-align:center;gap:14px;margin-bottom:22px}
+.veh-head > div{display:flex;flex-direction:column;align-items:center}
+.veh-head .label{font-size:clamp(1.1rem,2.6vw,1.6rem);font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#d3aa49;line-height:1.2;margin-bottom:10px;padding-left:.26em}
+.veh h2{font-size:clamp(1.7rem,4vw,2.6rem);font-weight:600;letter-spacing:-.015em;line-height:1.15;margin:0 0 8px;color:#f3efe8}
+.specs{font-size:.92rem;letter-spacing:.02em}
+.veh-cta{justify-content:center}
+.label{letter-spacing:.24em;text-transform:uppercase;font-size:.78rem;font-weight:600;color:#bd9736}
+.occ-line{font-size:clamp(1.05rem,2.4vw,1.4rem);font-weight:500;letter-spacing:.01em;line-height:1.6;max-width:44ch}
+.occ-line i{color:#bd9736;opacity:.8}
+.final h2{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:600;letter-spacing:-.015em}
+.cb-form h3{font-size:1.5rem;font-weight:700;letter-spacing:-.01em}
+.pb-col h3{color:#bd9736}
+.bar span{background:#bd9736}
+.nav-links a::after{background:#bd9736}
+@media (max-width:640px){.veh-head .label{letter-spacing:.2em}}
+
+.occ-line{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 30px;max-width:820px}
+.occ-line span{display:inline-flex;align-items:center;gap:10px}
+.occ-line span::before{content:"";width:6px;height:6px;border-radius:50%;background:#bd9736;flex:none}
+.final .cta-row .btn{min-width:210px}
+@media (max-width:640px){.occ-line{gap:10px 22px}.final .cta-row{flex-direction:column;align-items:center}.final .cta-row .btn{width:min(280px,100%)}}
+.final .cta-row .btn-ghost{border-radius:999px;padding:15px 28px;font-weight:700;border:1px solid rgba(211,170,73,.55);color:#f3efe8;background:rgba(189,151,54,.08)}
+.final .cta-row .btn-ghost:hover{background:rgba(189,151,54,.16);border-color:#d3aa49}
+
+/* spec panel: wider font safe */
+.pb-info{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.pb-list{gap:16px 26px}
+.pb-list li{white-space:normal;align-items:flex-start;font-size:.95rem;line-height:1.45;min-width:0}
+.pb-list li span{min-width:0;overflow-wrap:anywhere;padding-top:2px}
+.pb-list svg{margin-top:0}
+@media (max-width:1240px){
+  .pb-info{grid-template-columns:1fr}
+  .pb-col+.pb-col{border-left:0;border-top:1px solid var(--line)}
+  .pb-list{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:900px){.pb-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.pb-list{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.1-1.34A9.9 9.9 0 1 0 12.04 2zm0 18.1a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.03.8.8-2.95-.2-.31a8.2 8.2 0 1 1 6.9 3.8zm4.5-6.14c-.25-.12-1.47-.72-1.7-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.79.97-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.71-1.33.08-.16.04-.3-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.41-.56-.42h-.47a.9.9 0 0 0-.66.31 2.77 2.77 0 0 0-.87 2.06 4.8 4.8 0 0 0 1.01 2.56 11 11 0 0 0 4.22 3.73c1.57.68 2.19.74 2.98.62.48-.07 1.47-.6 1.68-1.18.2-.58.2-1.08.14-1.18-.06-.1-.23-.17-.48-.29z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M15 18l-6-6 6-6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-light" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 3v2M5.6 5.6l1.4 1.4M3 12h2M19 12h2M17 7l1.4-1.4M9 18h6M10 21h4M8.5 14.5a5 5 0 1 1 7 0c-.7.7-1.1 1.5-1.2 2.5h-4.6c-.1-1-.5-1.8-1.2-2.5z"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 9v6h4l5 4V5L8 9H4zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></symbol>
+  <symbol id="i-tv" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v11H3zM8 21h8M12 17v4"/></symbol>
+  <symbol id="i-seat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M6 4h8a2 2 0 0 1 2 2v7H6zM4 13h16v4H4zM6 17v3M18 17v3"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></symbol>
+  <symbol id="i-cake" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 21h16v-8H4zM4 16c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 4 0M12 13V9M12 6.5c-.8-.6-.8-1.9 0-3 .8 1.1.8 2.4 0 3z"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M2 9l10-5 10 5-10 5zM6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></symbol>
+  <symbol id="i-ring" viewBox="0 0 24 24"><circle cx="12" cy="14.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M9 4h6l-1.5 3.5h-3z"/></symbol>
+  <symbol id="i-music" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="16" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M10.5 13.5 3 11l1.5-1.5 8 .5 4.5-4.5a2 2 0 0 1 3 3L15.5 13l.5 8-1.5 1.5-2.5-7.5-3 3V21l-1.5 1-1-3.5-3.5-1 1-1.5h3z"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 15l6-6 6 6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-disco" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v3"/><circle cx="12" cy="13" r="7.5"/><path d="M4.6 11.5h14.8M4.6 14.5h14.8M12 5.5c-2.6 2.2-3.6 4.7-3.6 7.5s1 5.3 3.6 7.5M12 5.5c2.6 2.2 3.6 4.7 3.6 7.5s-1 5.3-3.6 7.5"/></g></symbol>
+  <symbol id="i-bus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3 16V8.5C3 7 4 6 5.5 6h11.2c.9 0 1.7.5 2.1 1.3L21 11.5V16a1 1 0 0 1-1 1h-1M5 17H4a1 1 0 0 1-1-1M9.5 17h5"/><path d="M3 11.5h18M7.5 6v5.5M12 6v5.5M16.5 6v5.5"/><circle cx="7.2" cy="17.3" r="1.8"/><circle cx="16.8" cy="17.3" r="1.8"/></g></symbol>
+  <symbol id="i-van" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M2.5 15.5V9c0-1.4 1.1-2.5 2.5-2.5h9.5l4.2 4 2 .9c.5.2.8.7.8 1.2v2.9a1 1 0 0 1-1 1h-1.2M5.2 16.5H3.5a1 1 0 0 1-1-1M9.6 16.5h5.1"/><path d="M14.5 6.5V11h4.2M9 6.5V11h5.5M2.5 11H9"/><circle cx="7.4" cy="16.8" r="1.9"/><circle cx="16.9" cy="16.8" r="1.9"/></g></symbol>
+  <symbol id="i-brief" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 12.5h18"/></g></symbol>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <nav class="nav-links" aria-label="Fleet">
+      <a href="#party-bus">Party Bus</a>
+      <a href="#minibus">Executive Minibus</a>
+      <a href="#v-class">Mercedes V-Class</a>
+      <a href="#rolls-royce">Rolls-Royce</a>
+    </nav>
+    <a class="hdr-rev" href="#reviews" aria-label="Rated 5 stars on Google"><svg class="hdr-g" viewBox="0 0 48 48" role="img" aria-label="Google"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span class="hdr-stars" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></span><span class="hdr-q" aria-live="polite"></span></a>
+    <a class="hdr-num js-call" href="#" aria-label="Call 07753 626273"><svg><use href="#i-phone"/></svg><span class="js-num">07753 626273</span></a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-bg" role="img" aria-label="Black Rolls-Royce Cullinan"></div>
+  <div class="wrap">
+    <img class="hero-logo rv" src="img/logo-light.png" alt="ABD – Always Be Driven Executive Travel">
+    <h1 class="rv">Arrive <span class="serif">in style.</span></h1>
+
+    <nav class="tiers rv" aria-label="Choose your vehicle">
+      <a class="tier" href="#party-bus"><svg class="arr"><use href="#i-down"/></svg><span class="ti"><svg><use href="#i-disco"/></svg></span><b>Party Bus</b></a>
+      <a class="tier" href="#minibus"><svg class="arr"><use href="#i-down"/></svg><span class="ti"><svg><use href="#i-bus"/></svg></span><b>Executive Minibus</b></a>
+      <a class="tier" href="#v-class"><svg class="arr"><use href="#i-down"/></svg><span class="ti"><svg><use href="#i-van"/></svg></span><b>Mercedes V-Class</b></a>
+      <a class="tier" href="#rolls-royce"><svg class="arr"><use href="#i-down"/></svg><span class="ti"><svg><use href="#i-crown"/></svg></span><b>Rolls-Royce</b></a>
+    </nav>
+
+    <div class="cta-row rv">
+      <a class="btn btn-gold js-call" href="#"><svg><use href="#i-phone"/></svg>Call now</a>
+      <a class="btn btn-wa js-wa" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp us</a>
+    </div>
+    <div class="reply rv"><span class="dot"></span>Online now · We reply within 10 mins</div>
+  </div>
+</section>
+
+<!-- GOOGLE REVIEWS -->
+<section class="reviews" id="reviews" aria-label="Google reviews">
+  <div class="wrap rv">
+    <div class="gr-card">
+      <div class="gr-top">
+        <svg class="gr-g" viewBox="0 0 48 48" role="img" aria-label="Google"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+        <span class="gr-score">5.0</span>
+        <span class="gr-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></span>
+        <a class="gr-all" href="https://www.google.com/maps/search/?api=1&amp;query=ABD+Executive+Travel+Bolton&amp;query_place_id=ChIJoX1s4TDC8w4RiO3bjF7IFwc" target="_blank" rel="noopener">Read all</a>
+      </div>
+      <p class="gr-quote" aria-live="polite"><span class="gr-text"></span> <span class="gr-name"></span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 01 PARTY BUS -->
+<section class="veh" id="party-bus">
+  <div class="wrap veh-head rv">
+    <div>
+      <div class="label">Party Bus</div>
+      <h2>The party starts before you arrive.</h2>
+    </div>
+      <a class="btn btn-wa js-wa veh-enq" data-veh="Party Bus" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Enquire about the Party Bus</a>
+  </div>
+
+  <div class="cblock" data-auto="6500">
+    <div class="cf cf-vid rv" tabindex="0" aria-roledescription="carousel" aria-label="Party bus videos">
+      <div class="sl"><video src="vid/party-1.mp4" poster="vid/party-1.jpg" muted loop playsinline preload="metadata" aria-label="Group partying on the ABD party bus"></video></div>
+      <div class="sl"><video src="vid/party-2.mp4" poster="vid/party-2.jpg" muted loop playsinline preload="metadata" aria-label="Customers dancing on the party bus"></video></div>
+      <div class="sl"><video src="vid/party-3.mp4" poster="vid/party-3.jpg" muted loop playsinline preload="metadata" aria-label="Customers celebrating on the party bus"></video></div>
+      <div class="sl"><video src="vid/party-4.mp4" poster="vid/party-4.jpg" muted loop playsinline preload="metadata" aria-label="Party on board the ABD party bus"></video></div>
+    </div>
+    <div class="wrap prog"><button class="sbtn c-prev" aria-label="Previous"><svg><use href="#i-left"/></svg></button><div class="bar"><span class="c-bar"></span></div><button class="sbtn c-next" aria-label="Next"><svg><use href="#i-right"/></svg></button></div>
+  </div>
+
+  <div class="wrap">
+    <div class="pb-info">
+      <div class="pb-col">
+        <h3>Huge specification</h3>
+        <ul class="pb-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>16-seat Mercedes Sprinter</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Laser &amp; strobe lights</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Disco balls</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Starlight ceiling</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Ambient lighting</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Premium sound system</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Large TVs</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Full bar &amp; ice buckets</span></li></ul>
+      </div>
+      <div class="pb-col">
+        <h3>Events covered</h3>
+        <ul class="pb-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Birthdays</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Hen &amp; stag dos</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Proms</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Corporate events</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Nights out</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>&amp; much more</span></li></ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="cblock" data-auto="4500">
+    <div class="cf rv" tabindex="0" aria-roledescription="carousel" aria-label="Party bus photos">
+      <div class="sl"><img src="img/pb-ext-front.jpg" alt="Silver Mercedes Sprinter party bus, front" loading="lazy"></div>
+      <div class="sl"><img src="img/interior-front.jpg" alt="Party bus interior with leather seating, LED lighting and big screen" loading="lazy"></div>
+      <div class="sl"><img src="img/bar-screen.jpg" alt="Party bus bar area with fridge and screen" loading="lazy"></div>
+      <div class="sl"><img src="img/pb-ext-side.jpg" alt="Silver party bus, side view" loading="lazy"></div>
+      <div class="sl"><img src="img/interior-side.jpg" alt="Party bus seating with laser lights" loading="lazy"></div>
+      <div class="sl"><img src="img/interior-rear.jpg" alt="View down the party bus" loading="lazy"></div>
+      <div class="sl"><img src="img/pb-ext-rear.jpg" alt="Silver party bus, rear" loading="lazy"></div>
+    </div>
+    <div class="wrap prog"><button class="sbtn c-prev" aria-label="Previous"><svg><use href="#i-left"/></svg></button><div class="bar"><span class="c-bar"></span></div><button class="sbtn c-next" aria-label="Next"><svg><use href="#i-right"/></svg></button></div>
+  </div>
+  <div class="wrap veh-cta rv"><a class="btn btn-wa js-wa" data-veh="Party Bus" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Enquire about the Party Bus</a></div>
+</section>
+
+<!-- 02 LUXURY MINIBUS -->
+<section class="veh" id="minibus">
+  <div class="wrap">
+    <div class="veh-head rv">
+      <div>
+        <div class="label">Executive Minibus</div>
+        <h2>The whole group, together.</h2>
+        <p class="specs">Mercedes-Benz leather seats · Ambient lighting · Group travel &amp; airport runs</p>
+      </div>
+      <a class="btn btn-wa js-wa veh-enq" data-veh="Executive Minibus" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Enquire about the Minibus</a>
+    </div>
+  </div>
+  <div class="cblock" data-auto="4500">
+    <div class="cf rv" tabindex="0" aria-roledescription="carousel" aria-label="Executive minibus photos">
+      <div class="sl"><img src="img/mb-interior-1.jpg" alt="Executive minibus interior with quilted leather seats and blue ambient lighting" loading="lazy"></div>
+      <div class="sl"><img src="img/mb-exterior.jpg" alt="White Mercedes Sprinter executive minibus" loading="lazy" style="object-position:62% center"></div>
+      <div class="sl"><img src="img/mb-interior-2.jpg" alt="Rows of quilted leather seats in the executive minibus" loading="lazy"></div>
+    </div>
+    <div class="wrap prog"><button class="sbtn c-prev" aria-label="Previous"><svg><use href="#i-left"/></svg></button><div class="bar"><span class="c-bar"></span></div><button class="sbtn c-next" aria-label="Next"><svg><use href="#i-right"/></svg></button></div>
+  </div>
+  <div class="wrap">
+    <div class="veh-cta rv"><a class="btn btn-wa js-wa" data-veh="Executive Minibus" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Enquire about the Minibus</a></div>
+  </div>
+</section>
+
+<!-- 03 MERCEDES V-CLASS -->
+<section class="veh" id="v-class">
+  <div class="wrap veh-head rv">
+    <div>
+      <div class="label">Mercedes V-Class</div>
+      <h2>Executive comfort, door to door.</h2>
+      <p class="specs">Leather seating · Ambient lighting · Airport &amp; corporate</p>
+    </div>
+      <a class="btn btn-wa js-wa veh-enq" data-veh="Mercedes V-Class" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Enquire about the V-Class</a>
+  </div>
+  <div class="cblock" data-auto="4500">
+    <div class="cf rv" tabindex="0" aria-roledescription="carousel" aria-label="Mercedes V-Class photos">
+      <div class="sl"><img src="img/vc-front.jpg" alt="Black Mercedes V-Class front" loading="lazy"></div>
+      <div class="sl"><img src="img/vc-seats-rear.jpg" alt="V-Class rear seats with ambient lighting" loading="lazy"></div>
+      <div class="sl"><img src="img/vc-seats-lounge.jpg" alt="V-Class lounge seating" loading="lazy"></div>
+      <div class="sl"><img src="img/vc-rear.jpg" alt="Black Mercedes V-Class rear" loading="lazy"></div>
+      <div class="sl"><img src="img/vc-seats-side.jpg" alt="V-Class leather seats" loading="lazy"></div>
+      <div class="sl"><img src="img/vc-seats-door.jpg" alt="V-Class interior through the sliding door" loading="lazy"></div>
+      <div class="sl"><img src="img/vc-cupholder.jpg" alt="V-Class door with ambient lighting and cup holder" loading="lazy"></div>
+    </div>
+    <div class="wrap prog"><button class="sbtn c-prev" aria-label="Previous"><svg><use href="#i-left"/></svg></button><div class="bar"><span class="c-bar"></span></div><button class="sbtn c-next" aria-label="Next"><svg><use href="#i-right"/></svg></button></div>
+  </div>
+  <div class="wrap veh-cta rv"><a class="btn btn-wa js-wa" data-veh="Mercedes V-Class" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Enquire about the V-Class</a></div>
+</section>
+
+<!-- 04 ROLLS-ROYCE -->
+<section class="veh" id="rolls-royce">
+  <div class="wrap veh-head rv">
+    <div>
+      <div class="label">Rolls-Royce</div>
+      <h2>The ultimate arrival.</h2>
+      <p class="specs">Phantom · Cullinan · Weddings, proms &amp; VIP</p>
+    </div>
+      <a class="btn btn-wa js-wa veh-enq" data-veh="Rolls-Royce" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Enquire about the Rolls-Royce</a>
+  </div>
+  <div class="cblock" data-auto="4500">
+    <div class="cf rv" tabindex="0" aria-roledescription="carousel" aria-label="Rolls-Royce photos">
+      <div class="sl"><img src="img/rr-cullinan-front.jpg" alt="Black Rolls-Royce Cullinan" loading="lazy"></div>
+      <div class="sl"><img src="img/rr-phantom.jpg" alt="White Rolls-Royce Phantom" loading="lazy" style="object-position:30% center"></div>
+      <div class="sl"><img src="img/rr-interior-seat.jpg" alt="Rolls-Royce Phantom rear seat with champagne cooler" loading="lazy"></div>
+      <div class="sl"><img src="img/rr-cullinan-rear.jpg" alt="Black Rolls-Royce Cullinan rear" loading="lazy"></div>
+      <div class="sl"><img src="img/rr-interior-dash.jpg" alt="Rolls-Royce Phantom dashboard and clock" loading="lazy"></div>
+    </div>
+    <div class="wrap prog"><button class="sbtn c-prev" aria-label="Previous"><svg><use href="#i-left"/></svg></button><div class="bar"><span class="c-bar"></span></div><button class="sbtn c-next" aria-label="Next"><svg><use href="#i-right"/></svg></button></div>
+  </div>
+  <div class="wrap veh-cta rv"><a class="btn btn-wa js-wa" data-veh="Rolls-Royce" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Enquire about the Rolls-Royce</a></div>
+</section>
+
+<!-- OCCASIONS -->
+<section class="occ">
+  <div class="wrap rv">
+    <div class="label">Perfect for</div>
+    <p class="occ-line"><span>Weddings</span><span>Birthdays</span><span>Hen &amp; stag dos</span><span>Proms</span><span>Corporate events</span><span>Airport transfers</span><span>Nights out</span><span>&amp; more</span></p>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="wrap rv">
+    <h2>Check your date.</h2>
+    <div class="cta-row">
+      <a class="btn btn-gold js-call" href="#"><svg><use href="#i-phone"/></svg>Call now</a>
+      <a class="btn btn-wa js-wa" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp us</a>
+      <button class="btn btn-ghost js-cb desk-only" type="button">Request a call back</button>
+    </div>
+    <p class="reply">Replies within 10 minutes</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <img src="img/logo-light.png" alt="ABD Executive Travel">
+    <div>
+      <div><a class="js-call js-num" href="#"></a></div>
+      <div><a class="js-mail" href="#"></a></div>
+    </div>
+    <div>© <span id="yr"></span> ABD Executive Travel</div>
+  </div>
+</footer>
+
+<div class="mbar">
+  <div class="row">
+    <a class="btn btn-gold js-call" href="#"><svg><use href="#i-phone"/></svg>Call</a>
+    <a class="btn btn-wa js-wa" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+  </div>
+</div>
+<button class="totop" aria-label="Back to top"><svg><use href="#i-up"/></svg></button>
+
+<dialog class="cb-modal" id="cbModal" aria-labelledby="cbTitle">
+  <form class="cb-form" id="cbForm" method="dialog">
+    <button class="cb-x" type="button" aria-label="Close">&times;</button>
+    <h3 id="cbTitle">Request a call back</h3>
+    <p class="cb-sub">Leave your details and we'll ring you back within 10 minutes.</p>
+    <label>Your name<input name="name" required autocomplete="name" placeholder="e.g. Sophie"></label>
+    <label>Phone number<input name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="e.g. 07…"></label>
+    <div class="cb-row">
+      <label>Vehicle
+        <select name="veh"><option>Party Bus</option><option>Executive Minibus</option><option>Mercedes V-Class</option><option>Rolls-Royce</option><option>Not sure yet</option></select>
+      </label>
+      <label>Best time
+        <select name="when"><option>As soon as possible</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select>
+      </label>
+    </div>
+    <button class="btn btn-gold cb-send" type="submit"><svg><use href="#i-phone"/></svg>Send request</button>
+    <p class="cb-note">Sends your request to us on WhatsApp. Prefer to talk now? Call <a class="js-call js-num" href="#">07753 626273</a></p>
+  </form>
+</dialog>
+<div class="fab">
+  <button class="cb-pill js-cb" type="button"><svg><use href="#i-phone"/></svg>Request a call back</button>
+  <a class="circle js-wa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp us"><svg><use href="#i-wa"/></svg></a>
+</div>
+
+<script>
+/* ====== EDIT YOUR DETAILS HERE ====== */
+const CONFIG = {
+  phoneDisplay: "07753 626273",          // shown on the site
+  phoneDial:    "+447753626273",         // used for the Call button
+  whatsapp:     "447753626273",          // WhatsApp number: country code, no + or spaces
+  email:        "",                      // e.g. "bookings@abdexecutivetravel.co.uk" (leave blank to hide)
+  waMessage:    "Hi ABD, I'd like to check availability."
+};
+/* ==================================== */
+
+const waLink = msg => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
+document.querySelectorAll('.js-call').forEach(a => a.href = `tel:${CONFIG.phoneDial}`);
+document.querySelectorAll('.js-wa').forEach(a => a.href = waLink(a.dataset.veh
+  ? `Hi ABD, I'd like to check availability for the ${a.dataset.veh}.` : CONFIG.waMessage));
+document.querySelectorAll('.js-num').forEach(a => a.textContent = CONFIG.phoneDisplay);
+document.querySelectorAll('.js-mail').forEach(a => { if (CONFIG.email) { a.href = `mailto:${CONFIG.email}`; a.textContent = CONFIG.email; } else a.remove(); });
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+/* header + active fleet link */
+const hdr = document.querySelector('header');
+const onScroll = () => hdr.classList.toggle('scrolled', scrollY > 30);
+addEventListener('scroll', onScroll, {passive:true}); onScroll();
+const links = [...document.querySelectorAll('.nav-links a')];
+const secObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting)
+  links.forEach(l => l.classList.toggle('on', l.getAttribute('href') === '#' + e.target.id)); }), {rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('.veh').forEach(s => secObs.observe(s));
+new IntersectionObserver(([e]) => { if (e.isIntersecting) links.forEach(l => l.classList.remove('on')); }, {rootMargin:'-45% 0px -50% 0px'}).observe(document.getElementById('top'));
+
+
+/* ====== GOOGLE REVIEWS (paste real reviews here) ====== */
+const REVIEWS = [
+  { text: "I booked this bus for my birthday and I honestly had the best time ever! The driver was amazing and so accommodating.", name: "Millie R.", short: "…the best time ever!" },
+  { text: "…making our wedding transportation absolutely legendary! The interior is stunning..!", name: "Mo M.", short: "…absolutely legendary!" },
+  { text: "Everything went so smooth from the booking process to the end. Great communication and an amazing bus.", name: "Miss A.", short: "Great communication and an amazing bus." },
+  { text: "Fantastic experience. Very friendly driver. Good sound system on the bus", name: "Emma W.", short: "Very friendly driver." },
+  { text: "10/10 service", name: "Umar S.", short: "10/10 service" },
+];
+(() => {
+  const q = document.querySelector('.gr-quote'), t = q.querySelector('.gr-text'), nm = q.querySelector('.gr-name');
+  if (!REVIEWS.length) { q.style.display = 'none'; return; }
+  let i = 0;
+  const show = () => { t.textContent = '\u201C' + REVIEWS[i].text + '\u201D'; nm.textContent = REVIEWS[i].name; };
+  show();
+  if (REVIEWS.length > 1) setInterval(() => { q.classList.add('fade');
+    setTimeout(() => { i = (i + 1) % REVIEWS.length; show(); q.classList.remove('fade'); }, 500); }, 5000);
+})();
+
+
+/* header review ticker */
+(() => {
+  const hq = document.querySelector('.hdr-q'); if (!hq || !REVIEWS.length) return;
+  let k = 0;
+  const put = () => { const r = REVIEWS[k]; hq.innerHTML = ''; hq.append('\u201C' + (r.short || r.text) + '\u201D');
+    const b = document.createElement('b'); b.textContent = r.name; hq.append(b); };
+  put();
+  setInterval(() => { hq.classList.add('fade'); setTimeout(() => { k = (k + 1) % REVIEWS.length; put(); hq.classList.remove('fade'); }, 400); }, 4000);
+})();
+
+
+/* call back request -> WhatsApp */
+(() => {
+  const dlg = document.getElementById('cbModal'), form = document.getElementById('cbForm');
+  if (!dlg) return;
+  document.querySelectorAll('.js-cb').forEach(b => b.addEventListener('click', () => { try { dlg.showModal(); } catch (e) { dlg.setAttribute('open',''); } }));
+  dlg.querySelector('.cb-x').onclick = () => dlg.close();
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const f = Object.fromEntries(new FormData(form));
+    const msg = `Hi ABD, please call me back.\n\nName: ${f.name}\nNumber: ${f.phone}\nVehicle: ${f.veh}\nBest time: ${f.when}`;
+    const a = document.createElement('a'); a.href = waLink(msg); a.target = '_blank'; a.rel = 'noopener';
+    document.body.appendChild(a); a.click(); a.remove(); dlg.close(); form.reset();
+  });
+})();
+
+/* back to top */
+const totop = document.querySelector('.totop');
+addEventListener('scroll', () => totop.classList.toggle('show', scrollY > innerHeight * .8), {passive:true});
+totop.onclick = () => scrollTo({top:0, behavior:'smooth'});
+
+/* reveal */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach((el,i) => { el.style.transitionDelay = (i%4)*70+'ms'; io.observe(el); });
+
+/* lightbox */
+const pad2 = n => String(n).padStart(2,'0');
+const lb = document.createElement('div'); lb.className = 'lb';
+lb.innerHTML = `<div class="lb-n"></div><button class="lb-x" aria-label="Close">&times;</button>
+  <button class="sbtn lp" aria-label="Previous"><svg><use href="#i-left"/></svg></button><div class="lb-stage"></div>
+  <button class="sbtn ln" aria-label="Next"><svg><use href="#i-right"/></svg></button>`;
+document.body.appendChild(lb);
+const stage = lb.querySelector('.lb-stage'), lbn = lb.querySelector('.lb-n');
+let lbSet = null, lbCur = 0;
+function lbShow(n){ const sl = lbSet.slides; lbCur = (n + sl.length) % sl.length;
+  const m = sl[lbCur].querySelector('img,video').cloneNode(); m.removeAttribute('loading'); m.removeAttribute('style');
+  if (m.tagName === 'VIDEO') { m.muted = true; m.loop = true; m.playsInline = true; m.autoplay = true; }
+  stage.replaceChildren(m); lbn.textContent = `${pad2(lbCur+1)} / ${pad2(sl.length)}`;
+  if (m.tagName === 'VIDEO') { const p = m.play(); if (p) p.catch(()=>{}); } }
+function lbOpen(set, n){ lbSet = set; lbShow(n); lb.classList.add('open'); document.body.style.overflow = 'hidden'; }
+function lbClose(){ lb.classList.remove('open'); document.body.style.overflow = ''; stage.replaceChildren(); if (lbSet) lbSet.goTo(lbCur); }
+lb.querySelector('.lb-x').onclick = lbClose;
+lb.querySelector('.lp').onclick = () => lbShow(lbCur-1);
+lb.querySelector('.ln').onclick = () => lbShow(lbCur+1);
+lb.addEventListener('click', e => { if (e.target === lb || e.target === stage) lbClose(); });
+addEventListener('keydown', e => { if (!lb.classList.contains('open')) return;
+  if (e.key === 'Escape') lbClose(); if (e.key === 'ArrowLeft') lbShow(lbCur-1); if (e.key === 'ArrowRight') lbShow(lbCur+1); });
+let tx = null;
+lb.addEventListener('touchstart', e => tx = e.touches[0].clientX, {passive:true});
+lb.addEventListener('touchend', e => { if (tx === null) return; const dx = e.changedTouches[0].clientX - tx;
+  if (Math.abs(dx) > 45) lbShow(lbCur + (dx < 0 ? 1 : -1)); tx = null; });
+
+/* rotating coverflow carousels */
+document.querySelectorAll('.cblock').forEach(block => {
+  const cf = block.querySelector('.cf'), slides = [...cf.children], n = slides.length;
+  const bar = block.querySelector('.c-bar'), count = block.querySelector('.c-count');
+  const delay = +block.dataset.auto || 5000, vids = [...cf.querySelectorAll('video')];
+  let active = 0, timer = null, resume = null, inView = false, hover = false;
+
+  function layout(){
+    const mobile = innerWidth < 700, w = slides[0].offsetWidth;
+    const gap = w * (mobile ? .56 : (n > 3 ? .62 : .78));
+    slides.forEach((s,k) => {
+      let d = k - active; if (d > n/2) d -= n; if (d < -n/2) d += n;
+      const ad = Math.abs(d), far = ad > 2;
+      s.style.setProperty('--x', (d * gap * (ad > 1 ? .9 : 1)) + 'px');
+      s.style.setProperty('--s', Math.max(.6, 1 - ad * .16));
+      s.style.setProperty('--ry', (-d * 16) + 'deg');
+      s.style.setProperty('--o', far ? 0 : 1 - ad * .12);
+      s.style.setProperty('--b', Math.max(.4, 1 - ad * .3));
+      s.style.setProperty('--z', 10 - ad);
+      s.classList.toggle('on', d === 0);
+      s.setAttribute('aria-hidden', d !== 0);
+    });
+    if (count) count.innerHTML = `<b>${pad2(active + 1)}</b> / ${pad2(n)}`;
+  }
+  function runBar(){ bar.style.transition = 'none'; bar.style.width = '0'; void bar.offsetWidth;
+    if (timer) { bar.style.transition = `width ${delay}ms linear`; bar.style.width = '100%'; } }
+  function goTo(k){ active = (k + n) % n; layout(); if (timer) { stop(); start(); } }
+  function start(){ if (timer || !inView || hover || lb.classList.contains('open')) return;
+    timer = setInterval(() => { active = (active + 1) % n; layout(); runBar(); }, delay); runBar(); }
+  function stop(){ clearInterval(timer); timer = null; runBar(); }
+  function nudge(){ stop(); clearTimeout(resume); resume = setTimeout(start, 7000); }
+
+  block.querySelector('.c-prev').onclick = () => { nudge(); goTo(active - 1); };
+  block.querySelector('.c-next').onclick = () => { nudge(); goTo(active + 1); };
+  cf.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') { nudge(); goTo(active-1); } if (e.key === 'ArrowRight') { nudge(); goTo(active+1); } });
+  cf.addEventListener('mouseenter', () => { hover = true; stop(); });
+  cf.addEventListener('mouseleave', () => { hover = false; start(); });
+
+  let x0 = null, y0 = 0, swiped = false;
+  cf.addEventListener('pointerdown', e => { x0 = e.clientX; y0 = e.clientY; swiped = false; });
+  cf.addEventListener('pointerup', e => { if (x0 === null) return; const dx = e.clientX - x0, dy = e.clientY - y0; x0 = null;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) { swiped = true; nudge(); goTo(active + (dx < 0 ? 1 : -1)); } });
+  cf.addEventListener('pointercancel', () => x0 = null);
+
+  const set = {slides, goTo};
+  slides.forEach((s,k) => s.addEventListener('click', () => { if (swiped) return;
+    if (k === active) { stop(); lbOpen(set, k); } else { nudge(); goTo(k); } }));
+
+  new IntersectionObserver(([e]) => { inView = e.isIntersecting;
+    vids.forEach(v => { if (inView) { const p = v.play(); if (p) p.catch(()=>{}); } else v.pause(); });
+    inView ? start() : stop();
+  }, {threshold:.35}).observe(cf);
+  document.addEventListener('visibilitychange', () => document.hidden ? stop() : start());
+  lb.addEventListener('transitionend', () => { if (!lb.classList.contains('open')) start(); });
+  addEventListener('resize', layout);
+  layout();
+});
+</script>
+</body>
+</html>
