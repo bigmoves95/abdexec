@@ -445,6 +445,24 @@ h1,h2,h3,.serif,.occ-line,.cb-form h3,.veh-head .label,.hero .serif,.hero h1,.rv
 .lp-lbl{height:20px;min-height:0}
 .lp-grid > label{grid-template-rows:20px auto}
 .lp-grid > label,.lp-field{gap:6px}
+
+/* phone-width safety: nothing spills past the screen */
+.btn{max-width:100%}
+.lp-submit,.veh-enq,.cb-send{white-space:normal;text-align:center;line-height:1.25}
+.gr-top{flex-wrap:wrap;row-gap:6px}
+@media (max-width:640px){
+  .lp-feats{grid-template-columns:repeat(2,minmax(0,1fr));width:100%;max-width:360px;margin-left:auto;margin-right:auto}
+  .lp-feats li{white-space:normal;text-align:left;min-width:0;line-height:1.2;justify-content:flex-start}
+}
+@media (max-width:360px){
+  .lp-feats li{font-size:.72rem;padding:8px 10px}
+  .lp-model{font-size:.74rem;letter-spacing:.08em}
+  .lp-form{padding:18px}
+  .gr-card{padding:16px}
+  .gr-stars svg{width:15px;height:15px}
+  .hero .cta-row .btn,.mbar .btn{font-size:.92rem}
+}
+@media (max-width:640px){.lp-feats li{min-height:46px;align-items:center}}
 </style>
 </head>
 <body>
@@ -537,7 +555,7 @@ h1,h2,h3,.serif,.occ-line,.cb-form h3,.veh-head .label,.hero .serif,.hero h1,.rv
         </label>
         <label class="lp-full">Pickup town / postcode<input name="pickup" required placeholder="e.g. Bolton BL1"></label>
       </div>
-      <button class="btn btn-wa lp-submit" type="submit"><svg><use href="#i-wa"/></svg>Check availability on WhatsApp</button>
+      <button class="btn btn-wa lp-submit" type="submit"><svg><use href="#i-wa"/></svg>Check on WhatsApp</button>
       <p class="lp-note">Prefer to talk? Call <a class="js-call js-num" href="#">07753 626273</a></p>
     </form>
   </div>
